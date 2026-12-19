@@ -1,0 +1,6 @@
+method,deepseek_7b,olmo_7b,qwen3_4b,qwen3_8b,qwen3_14b
+Supervised full-context summaries,0.768,0.842,0.875,0.875,0.908
+Full-context LAR-1,0.937,0.983,0.985,0.986,0.994
+Complete-array LAR-1,0.988,0.994,0.996,0.996,0.998
+Full-context LAR-2,0.945,0.987,0.988,0.99,0.994
+Complete-array LAR-2,0.988,0.995,0.996,0.996,0.996

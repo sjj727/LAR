@@ -1,0 +1,6 @@
+method,pythia_1b,pythia_6p9b,pythia_12b,llama2_7b,falcon_7b
+Supervised full-context summaries,0.653,0.702,0.734,0.612,0.719
+Full-context LAR-1,0.802,0.825,0.838,0.844,0.883
+Complete-array LAR-1,0.908,0.923,0.931,0.948,0.963
+Full-context LAR-2,0.893,0.908,0.916,0.934,0.942
+Complete-array LAR-2,0.952,0.96,0.961,0.976,0.984

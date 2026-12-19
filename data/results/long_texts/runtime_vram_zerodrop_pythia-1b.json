@@ -1,0 +1,382 @@
+[
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 128,
+    "config": "full_only",
+    "short_lags": [],
+    "n_row_starts": 0,
+    "n_targets": 127,
+    "median_s": 0.019410375000006752,
+    "peak_vram_gb": 2.180282368,
+    "n_tokens_eval": 127,
+    "ratio_vs_t2": 0.015625
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 128,
+    "config": "edges_full_single",
+    "short_lags": [
+      1
+    ],
+    "n_row_starts": 0,
+    "n_targets": 127,
+    "median_s": 0.036340360999929544,
+    "peak_vram_gb": 2.18556672,
+    "n_tokens_eval": 253,
+    "ratio_vs_t2": 0.031126968503937008
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 128,
+    "config": "zerodrop_S4",
+    "short_lags": [
+      1,
+      2,
+      4
+    ],
+    "n_row_starts": 4,
+    "n_targets": 127,
+    "median_s": 0.20101999400003479,
+    "peak_vram_gb": 2.197947904,
+    "n_tokens_eval": 1249,
+    "ratio_vs_t2": 0.15366633858267717
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 128,
+    "config": "zerodrop_S8",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 8,
+    "n_targets": 127,
+    "median_s": 0.48079982100011875,
+    "peak_vram_gb": 2.231743488,
+    "n_tokens_eval": 2455,
+    "ratio_vs_t2": 0.30204232283464566
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 128,
+    "config": "zerodrop_S12",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 12,
+    "n_targets": 127,
+    "median_s": 0.634089541000094,
+    "peak_vram_gb": 2.231743488,
+    "n_tokens_eval": 2709,
+    "ratio_vs_t2": 0.33329232283464566
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 256,
+    "config": "full_only",
+    "short_lags": [],
+    "n_row_starts": 0,
+    "n_targets": 255,
+    "median_s": 0.05872549900004742,
+    "peak_vram_gb": 2.328527872,
+    "n_tokens_eval": 255,
+    "ratio_vs_t2": 0.0078125
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 256,
+    "config": "edges_full_single",
+    "short_lags": [
+      1
+    ],
+    "n_row_starts": 0,
+    "n_targets": 255,
+    "median_s": 0.11320313300007001,
+    "peak_vram_gb": 2.340113408,
+    "n_tokens_eval": 509,
+    "ratio_vs_t2": 0.01559436274509804
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 256,
+    "config": "zerodrop_S4",
+    "short_lags": [
+      1,
+      2,
+      4
+    ],
+    "n_row_starts": 4,
+    "n_targets": 255,
+    "median_s": 0.42462773500005824,
+    "peak_vram_gb": 2.36537856,
+    "n_tokens_eval": 2529,
+    "ratio_vs_t2": 0.07748161764705883
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 256,
+    "config": "zerodrop_S8",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 8,
+    "n_targets": 255,
+    "median_s": 0.7809015059999638,
+    "peak_vram_gb": 2.440398336,
+    "n_tokens_eval": 5015,
+    "ratio_vs_t2": 0.15364583333333334
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 256,
+    "config": "zerodrop_S12",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 12,
+    "n_targets": 255,
+    "median_s": 0.9095872549999058,
+    "peak_vram_gb": 2.440398336,
+    "n_tokens_eval": 5525,
+    "ratio_vs_t2": 0.16927083333333334
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 512,
+    "config": "full_only",
+    "short_lags": [],
+    "n_row_starts": 0,
+    "n_targets": 511,
+    "median_s": 0.08949664500005383,
+    "peak_vram_gb": 2.625615872,
+    "n_tokens_eval": 511,
+    "ratio_vs_t2": 0.00390625
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 512,
+    "config": "edges_full_single",
+    "short_lags": [
+      1
+    ],
+    "n_row_starts": 0,
+    "n_targets": 511,
+    "median_s": 0.20024543599993194,
+    "peak_vram_gb": 2.65022464,
+    "n_tokens_eval": 1021,
+    "ratio_vs_t2": 0.007804855675146771
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 512,
+    "config": "zerodrop_S4",
+    "short_lags": [
+      1,
+      2,
+      4
+    ],
+    "n_row_starts": 4,
+    "n_targets": 511,
+    "median_s": 0.734808208000004,
+    "peak_vram_gb": 2.701257728,
+    "n_tokens_eval": 5089,
+    "ratio_vs_t2": 0.03890196917808219
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 512,
+    "config": "zerodrop_S8",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 8,
+    "n_targets": 511,
+    "median_s": 1.3134534440000607,
+    "peak_vram_gb": 2.862057984,
+    "n_tokens_eval": 10135,
+    "ratio_vs_t2": 0.07747523238747554
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 512,
+    "config": "zerodrop_S12",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 12,
+    "n_targets": 511,
+    "median_s": 1.5280887760000041,
+    "peak_vram_gb": 2.862057984,
+    "n_tokens_eval": 11157,
+    "ratio_vs_t2": 0.08528773238747554
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 1024,
+    "config": "full_only",
+    "short_lags": [],
+    "n_row_starts": 0,
+    "n_targets": 1023,
+    "median_s": 0.17641064899999037,
+    "peak_vram_gb": 3.21701888,
+    "n_tokens_eval": 1023,
+    "ratio_vs_t2": 0.001953125
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 1024,
+    "config": "edges_full_single",
+    "short_lags": [
+      1
+    ],
+    "n_row_starts": 0,
+    "n_targets": 1023,
+    "median_s": 0.3933344419999685,
+    "peak_vram_gb": 3.21701888,
+    "n_tokens_eval": 2045,
+    "ratio_vs_t2": 0.0039043407869012708
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 1024,
+    "config": "zerodrop_S4",
+    "short_lags": [
+      1,
+      2,
+      4
+    ],
+    "n_row_starts": 4,
+    "n_targets": 1023,
+    "median_s": 1.4261708050000834,
+    "peak_vram_gb": 3.318426624,
+    "n_tokens_eval": 10209,
+    "ratio_vs_t2": 0.019491156524926685
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 1024,
+    "config": "zerodrop_S8",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 8,
+    "n_targets": 1023,
+    "median_s": 2.4738723030000074,
+    "peak_vram_gb": 3.318040064,
+    "n_tokens_eval": 20375,
+    "ratio_vs_t2": 0.03890021688660802
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 1024,
+    "config": "zerodrop_S12",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 12,
+    "n_targets": 1023,
+    "median_s": 2.884039722999887,
+    "peak_vram_gb": 3.318040064,
+    "n_tokens_eval": 22421,
+    "ratio_vs_t2": 0.04280646688660802
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 2048,
+    "config": "full_only",
+    "short_lags": [],
+    "n_row_starts": 0,
+    "n_targets": 2047,
+    "median_s": 0.35920704199998,
+    "peak_vram_gb": 4.40226304,
+    "n_tokens_eval": 2047,
+    "ratio_vs_t2": 0.0009765625
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 2048,
+    "config": "edges_full_single",
+    "short_lags": [
+      1
+    ],
+    "n_row_starts": 0,
+    "n_targets": 2047,
+    "median_s": 0.7361923379999098,
+    "peak_vram_gb": 4.40226304,
+    "n_tokens_eval": 4093,
+    "ratio_vs_t2": 0.0019526479298974109
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 2048,
+    "config": "zerodrop_S4",
+    "short_lags": [
+      1,
+      2,
+      4
+    ],
+    "n_row_starts": 4,
+    "n_targets": 2047,
+    "median_s": 2.760806868000145,
+    "peak_vram_gb": 4.554800128,
+    "n_tokens_eval": 20449,
+    "ratio_vs_t2": 0.009755606527845628
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 2048,
+    "config": "zerodrop_S8",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 8,
+    "n_targets": 2047,
+    "median_s": 4.345681511999828,
+    "peak_vram_gb": 4.554413568,
+    "n_tokens_eval": 40855,
+    "ratio_vs_t2": 0.01949069904127992
+  },
+  {
+    "model": "EleutherAI/pythia-1b",
+    "T": 2048,
+    "config": "zerodrop_S12",
+    "short_lags": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_row_starts": 12,
+    "n_targets": 2047,
+    "median_s": 4.925853696000104,
+    "peak_vram_gb": 4.554413568,
+    "n_tokens_eval": 44949,
+    "ratio_vs_t2": 0.02144382404127992
+  }
+]
